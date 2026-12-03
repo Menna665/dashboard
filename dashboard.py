@@ -17,7 +17,7 @@ import pandas as pd
 import plotly.express as px
 import streamlit as st
 
-DATA = Path(r"E:\depi\Project\Final")   
+DATA = Path(__file__).parent 
 NOT_SPECIFIED = "Not specified"
 
 st.set_page_config(page_title="Talent & Job Market Dashboard", page_icon="📊", layout="wide")
