@@ -1,0 +1,161 @@
+cohort_type,target_role,skill,total_candidates,total_jobs,market_demand_pct,talent_supply_pct,skill_gap_pct,avg_readiness,has_job_data,measured,gap_status_label
+real,Data Analyst & Science,teamwork,10,127,50.39,20.0,30.39,3.5,true,true,demand higher than supply
+real,AI / ML Engineer,cloud,13,1003,25.72,7.69,18.03,4.0,true,true,demand higher than supply
+real,Data Analyst & Science,cloud,10,127,25.98,10.0,15.98,3.0,true,true,demand higher than supply
+real,Data Engineer,cloud,7,51,27.45,14.29,13.16,3.0,true,true,demand higher than supply
+real,AI / ML Engineer,communication,13,1003,26.92,15.38,11.54,3.0,true,true,demand higher than supply
+real,Data Analyst & Science,git,10,127,18.9,10.0,8.9,3.0,true,true,demand higher than supply
+real,Data Analyst & Science,communication,10,127,18.11,10.0,8.11,1.0,true,true,demand higher than supply
+real,Data Engineer,communication,7,51,21.57,14.29,7.28,3.0,true,true,demand higher than supply
+real,Data Engineer,sql,7,51,76.47,71.43,5.04,3.2,true,true,demand higher than supply
+real,Data Engineer,problem solving,7,51,15.69,14.29,1.4,3.0,true,true,demand higher than supply
+real,Data Analyst & Science,machine learning,10,127,39.37,40.0,-0.63,2.75,true,true,supply equal to or higher than demand
+real,AI / ML Engineer,power bi,13,1003,4.29,7.69,-3.4,3.0,true,true,supply equal to or higher than demand
+real,Data Analyst & Science,python,10,127,76.38,80.0,-3.62,3.38,true,true,supply equal to or higher than demand
+real,Data Analyst & Science,problem solving,10,127,15.75,20.0,-4.25,2.5,true,true,supply equal to or higher than demand
+real,AI / ML Engineer,sales,13,0,0.0,7.69,,1.0,false,false,not_measured (not in the form)
+real,AI / ML Engineer,java,13,0,0.0,7.69,,4.0,false,true,skill held by students but not demanded in this role
+real,Data Analyst & Science,statistics,10,127,51.97,60.0,-8.03,3.17,true,true,supply equal to or higher than demand
+real,AI / ML Engineer,data analysis,13,1003,6.08,15.38,-9.3,3.5,true,true,supply equal to or higher than demand
+real,Data Analyst & Science,java,10,0,0.0,10.0,,4.0,false,true,skill held by students but not demanded in this role
+real,Data Analyst & Science,project management,10,0,0.0,10.0,,3.0,false,true,skill held by students but not demanded in this role
+real,Data Analyst & Science,sales,10,0,0.0,10.0,,3.0,false,false,not_measured (not in the form)
+real,Data Analyst & Science,linux,10,127,18.11,30.0,-11.89,3.67,true,true,supply equal to or higher than demand
+real,Data Engineer,c++,7,0,0.0,14.29,,1.0,false,true,skill held by students but not demanded in this role
+real,Data Engineer,java,7,0,0.0,14.29,,3.0,false,true,skill held by students but not demanded in this role
+real,Data Engineer,teamwork,7,51,13.73,28.57,-14.84,3.0,true,true,supply equal to or higher than demand
+real,Data Engineer,python,7,51,70.59,85.71,-15.12,3.17,true,true,supply equal to or higher than demand
+real,Data Engineer,statistics,7,51,27.45,42.86,-15.41,3.0,true,true,supply equal to or higher than demand
+real,Data Analyst & Science,javascript,10,0,0.0,20.0,,3.5,false,true,skill held by students but not demanded in this role
+real,Cybersecurity Specialist,system administration,5,0,0.0,20.0,,4.0,false,false,not_measured (not in the form)
+real,Cybersecurity Specialist,soc & dfir,5,0,0.0,20.0,,4.0,false,false,not_measured (not in the form)
+real,Frontend Developer,machine learning,5,0,0.0,20.0,,4.0,false,true,skill held by students but not demanded in this role
+real,Data Analyst & Science,html/css,10,0,0.0,20.0,,3.5,false,true,skill held by students but not demanded in this role
+real,Frontend Developer,python,5,0,0.0,20.0,,4.0,false,true,skill held by students but not demanded in this role
+real,Frontend Developer,statistics,5,0,0.0,20.0,,4.0,false,true,skill held by students but not demanded in this role
+real,Data Analyst & Science,presentation,10,0,0.0,20.0,,3.5,false,true,skill held by students but not demanded in this role
+real,Cybersecurity Specialist,data analysis,5,0,0.0,20.0,,2.0,false,true,skill held by students but not demanded in this role
+real,Frontend Developer,communication,5,0,0.0,20.0,,4.0,false,true,skill held by students but not demanded in this role
+real,Cybersecurity Specialist,proxmox virtualization,5,0,0.0,20.0,,4.0,false,false,not_measured (not in the form)
+real,Frontend Developer,git,5,0,0.0,20.0,,4.0,false,true,skill held by students but not demanded in this role
+real,Cybersecurity Specialist,linux,5,0,0.0,20.0,,4.0,false,true,skill held by students but not demanded in this role
+real,Frontend Developer,java,5,0,0.0,20.0,,4.0,false,true,skill held by students but not demanded in this role
+real,Frontend Developer,data analysis,5,0,0.0,20.0,,4.0,false,true,skill held by students but not demanded in this role
+real,Cybersecurity Specialist,marketing,5,0,0.0,20.0,,1.0,false,false,not_measured (not in the form)
+real,Cybersecurity Specialist,sql,5,0,0.0,20.0,,2.0,false,true,skill held by students but not demanded in this role
+real,Cybersecurity Specialist,docker,5,0,0.0,20.0,,4.0,false,false,not_measured (not in the form)
+real,Frontend Developer,excel,5,0,0.0,20.0,,4.0,false,true,skill held by students but not demanded in this role
+real,Frontend Developer,presentation,5,0,0.0,20.0,,4.0,false,true,skill held by students but not demanded in this role
+real,AI / ML Engineer,sql,13,1003,25.12,46.15,-21.03,3.33,true,true,supply equal to or higher than demand
+real,Data Analyst & Science,power bi,10,127,37.8,60.0,-22.2,3.33,true,true,supply equal to or higher than demand
+real,AI / ML Engineer,html/css,13,0,0.0,23.08,,2.67,false,true,skill held by students but not demanded in this role
+real,AI / ML Engineer,problem solving,13,1003,21.54,46.15,-24.61,2.67,true,true,supply equal to or higher than demand
+real,AI / ML Engineer,statistics,13,1003,20.94,46.15,-25.21,3.17,true,true,supply equal to or higher than demand
+real,Data Engineer,machine learning,7,0,0.0,28.57,,3.0,false,true,skill held by students but not demanded in this role
+real,Data Engineer,presentation,7,0,0.0,28.57,,3.0,false,true,skill held by students but not demanded in this role
+real,Data Engineer,javascript,7,0,0.0,28.57,,3.5,false,true,skill held by students but not demanded in this role
+real,AI / ML Engineer,presentation,13,0,0.0,30.77,,3.25,false,true,skill held by students but not demanded in this role
+real,AI / ML Engineer,javascript,13,0,0.0,30.77,,3.25,false,true,skill held by students but not demanded in this role
+real,AI / ML Engineer,git,13,1003,19.14,53.85,-34.71,3.29,true,true,supply equal to or higher than demand
+real,AI / ML Engineer,python,13,1003,56.13,92.31,-36.18,2.92,true,true,supply equal to or higher than demand
+real,Cybersecurity Specialist,machine learning,5,0,0.0,40.0,,1.5,false,true,skill held by students but not demanded in this role
+real,Cybersecurity Specialist,java,5,0,0.0,40.0,,1.5,false,true,skill held by students but not demanded in this role
+real,Cybersecurity Specialist,problem solving,5,0,0.0,40.0,,3.5,false,true,skill held by students but not demanded in this role
+real,Cybersecurity Specialist,git,5,0,0.0,40.0,,4.0,false,true,skill held by students but not demanded in this role
+real,Frontend Developer,sql,5,0,0.0,40.0,,3.0,false,true,skill held by students but not demanded in this role
+real,Frontend Developer,teamwork,5,0,0.0,40.0,,4.0,false,true,skill held by students but not demanded in this role
+real,Cybersecurity Specialist,presentation,5,0,0.0,40.0,,2.5,false,true,skill held by students but not demanded in this role
+real,Frontend Developer,power bi,5,0,0.0,40.0,,3.0,false,true,skill held by students but not demanded in this role
+real,Frontend Developer,project management,5,0,0.0,40.0,,4.0,false,true,skill held by students but not demanded in this role
+real,Cybersecurity Specialist,statistics,5,0,0.0,40.0,,1.5,false,true,skill held by students but not demanded in this role
+real,Data Analyst & Science,sql,10,127,48.03,90.0,-41.97,3.11,true,true,supply equal to or higher than demand
+real,Data Engineer,power bi,7,0,0.0,42.86,,3.0,false,true,skill held by students but not demanded in this role
+real,Data Engineer,data analysis,7,0,0.0,42.86,,3.0,false,true,skill held by students but not demanded in this role
+real,Data Engineer,project management,7,0,0.0,42.86,,3.0,false,true,skill held by students but not demanded in this role
+real,AI / ML Engineer,excel,13,0,0.0,46.15,,2.67,false,true,skill held by students but not demanded in this role
+real,Software & DevOps Engineer,linux,2,0,0.0,50.0,,2.0,false,true,skill held by students but not demanded in this role
+real,Software & DevOps Engineer,presentation,2,0,0.0,50.0,,2.0,false,true,skill held by students but not demanded in this role
+real,Software & DevOps Engineer,sql,2,0,0.0,50.0,,2.0,false,true,skill held by students but not demanded in this role
+real,Healthcare,project management,2,0,0.0,50.0,,5.0,false,true,skill held by students but not demanded in this role
+real,Healthcare,customer service,2,0,0.0,50.0,,5.0,false,false,not_measured (not in the form)
+real,Mobile App Developer,problem solving,2,0,0.0,50.0,,3.0,false,true,skill held by students but not demanded in this role
+real,Software & DevOps Engineer,javascript,2,0,0.0,50.0,,4.0,false,true,skill held by students but not demanded in this role
+real,"Design, Media & Marketing",sales,2,0,0.0,50.0,,5.0,false,false,not_measured (not in the form)
+real,Backend Developer,presentation,2,0,0.0,50.0,,3.0,false,true,skill held by students but not demanded in this role
+real,Healthcare,teamwork,2,0,0.0,50.0,,5.0,false,true,skill held by students but not demanded in this role
+real,Backend Developer,sql,2,0,0.0,50.0,,1.0,false,true,skill held by students but not demanded in this role
+real,"Design, Media & Marketing",marketing,2,0,0.0,50.0,,5.0,false,false,not_measured (not in the form)
+real,"Design, Media & Marketing",seo & geo,2,0,0.0,50.0,,5.0,false,false,not_measured (not in the form)
+real,"Design, Media & Marketing",excel,2,0,0.0,50.0,,5.0,false,true,skill held by students but not demanded in this role
+real,"Design, Media & Marketing",project management,2,0,0.0,50.0,,5.0,false,true,skill held by students but not demanded in this role
+real,Software & DevOps Engineer,marketing,2,0,0.0,50.0,,4.0,false,false,not_measured (not in the form)
+real,Healthcare,marketing,2,0,0.0,50.0,,5.0,false,false,not_measured (not in the form)
+real,"Design, Media & Marketing",cloud,2,0,0.0,50.0,,5.0,false,true,skill held by students but not demanded in this role
+real,Software & DevOps Engineer,machine learning,2,0,0.0,50.0,,4.0,false,true,skill held by students but not demanded in this role
+real,Software & DevOps Engineer,excel,2,0,0.0,50.0,,2.0,false,true,skill held by students but not demanded in this role
+real,Backend Developer,marketing,2,0,0.0,50.0,,1.0,false,false,not_measured (not in the form)
+real,Software & DevOps Engineer,html/css,2,0,0.0,50.0,,4.0,false,true,skill held by students but not demanded in this role
+real,Healthcare,data analysis,2,0,0.0,50.0,,5.0,false,true,skill held by students but not demanded in this role
+real,"Design, Media & Marketing",python,2,0,0.0,50.0,,5.0,false,true,skill held by students but not demanded in this role
+real,Healthcare,communication,2,0,0.0,50.0,,5.0,false,true,skill held by students but not demanded in this role
+real,Mobile App Developer,statistics,2,0,0.0,50.0,,2.0,false,true,skill held by students but not demanded in this role
+real,Healthcare,problem solving,2,0,0.0,50.0,,5.0,false,true,skill held by students but not demanded in this role
+real,"Design, Media & Marketing",problem solving,2,0,0.0,50.0,,5.0,false,true,skill held by students but not demanded in this role
+real,Healthcare,presentation,2,0,0.0,50.0,,5.0,false,true,skill held by students but not demanded in this role
+real,"Design, Media & Marketing",html/css,2,0,0.0,50.0,,5.0,false,true,skill held by students but not demanded in this role
+real,Mobile App Developer,excel,2,0,0.0,50.0,,2.0,false,true,skill held by students but not demanded in this role
+real,Backend Developer,statistics,2,0,0.0,50.0,,1.0,false,true,skill held by students but not demanded in this role
+real,Software & DevOps Engineer,project management,2,0,0.0,50.0,,2.0,false,true,skill held by students but not demanded in this role
+real,Mobile App Developer,project management,2,0,0.0,50.0,,3.0,false,true,skill held by students but not demanded in this role
+real,"Design, Media & Marketing",machine learning,2,0,0.0,50.0,,5.0,false,true,skill held by students but not demanded in this role
+real,"Design, Media & Marketing",customer service,2,0,0.0,50.0,,5.0,false,false,not_measured (not in the form)
+real,Healthcare,excel,2,0,0.0,50.0,,5.0,false,true,skill held by students but not demanded in this role
+real,Backend Developer,javascript,2,0,0.0,50.0,,1.0,false,true,skill held by students but not demanded in this role
+real,"Design, Media & Marketing",javascript,2,0,0.0,50.0,,5.0,false,true,skill held by students but not demanded in this role
+real,Software & DevOps Engineer,python,2,0,0.0,50.0,,2.0,false,true,skill held by students but not demanded in this role
+real,"Design, Media & Marketing",presentation,2,0,0.0,50.0,,5.0,false,true,skill held by students but not demanded in this role
+real,AI / ML Engineer,teamwork,13,1003,22.13,76.92,-54.79,2.5,true,true,supply equal to or higher than demand
+real,Data Engineer,excel,7,0,0.0,57.14,,3.0,false,true,skill held by students but not demanded in this role
+real,Frontend Developer,javascript,5,0,0.0,60.0,,3.33,false,true,skill held by students but not demanded in this role
+real,Cybersecurity Specialist,excel,5,0,0.0,60.0,,2.33,false,true,skill held by students but not demanded in this role
+real,Cybersecurity Specialist,javascript,5,0,0.0,60.0,,3.67,false,true,skill held by students but not demanded in this role
+real,Cybersecurity Specialist,html/css,5,0,0.0,60.0,,3.67,false,true,skill held by students but not demanded in this role
+real,Cybersecurity Specialist,teamwork,5,0,0.0,60.0,,2.0,false,true,skill held by students but not demanded in this role
+real,AI / ML Engineer,machine learning,13,1003,12.66,76.92,-64.26,3.0,true,true,supply equal to or higher than demand
+real,Data Analyst & Science,excel,10,0,0.0,70.0,,3.14,false,true,skill held by students but not demanded in this role
+real,Data Engineer,html/css,7,0,0.0,71.43,,3.2,false,true,skill held by students but not demanded in this role
+real,Data Analyst & Science,data analysis,10,0,0.0,80.0,,3.13,false,true,skill held by students but not demanded in this role
+real,Cybersecurity Specialist,communication,5,0,0.0,80.0,,2.75,false,true,skill held by students but not demanded in this role
+real,Engineering,teamwork,1,804,8.71,100.0,-91.29,2.0,true,true,supply equal to or higher than demand
+real,Frontend Developer,html/css,5,0,0.0,100.0,,2.4,false,true,skill held by students but not demanded in this role
+real,Software Tester / QA,sql,1,0,0.0,100.0,,2.0,false,true,skill held by students but not demanded in this role
+real,Software Tester / QA,data analysis,1,0,0.0,100.0,,2.0,false,true,skill held by students but not demanded in this role
+real,Network Engineer,sql,1,0,0.0,100.0,,4.0,false,true,skill held by students but not demanded in this role
+real,Software Tester / QA,java,1,0,0.0,100.0,,2.0,false,true,skill held by students but not demanded in this role
+real,Mobile App Developer,html/css,2,0,0.0,100.0,,2.5,false,true,skill held by students but not demanded in this role
+real,Backend Developer,python,2,0,0.0,100.0,,2.0,false,true,skill held by students but not demanded in this role
+real,Network Engineer,power bi,1,0,0.0,100.0,,4.0,false,true,skill held by students but not demanded in this role
+real,Backend Developer,communication,2,0,0.0,100.0,,2.0,false,true,skill held by students but not demanded in this role
+real,Mobile App Developer,python,2,0,0.0,100.0,,2.5,false,true,skill held by students but not demanded in this role
+real,Software & DevOps Engineer,problem solving,2,0,0.0,100.0,,3.0,false,true,skill held by students but not demanded in this role
+real,Backend Developer,git,2,0,0.0,100.0,,2.0,false,true,skill held by students but not demanded in this role
+real,Software Tester / QA,problem solving,1,0,0.0,100.0,,2.0,false,true,skill held by students but not demanded in this role
+real,Mobile App Developer,communication,2,0,0.0,100.0,,2.5,false,true,skill held by students but not demanded in this role
+real,Backend Developer,html/css,2,0,0.0,100.0,,2.0,false,true,skill held by students but not demanded in this role
+real,Mobile App Developer,sql,2,0,0.0,100.0,,2.5,false,true,skill held by students but not demanded in this role
+real,Backend Developer,problem solving,2,0,0.0,100.0,,2.0,false,true,skill held by students but not demanded in this role
+real,Network Engineer,python,1,0,0.0,100.0,,4.0,false,true,skill held by students but not demanded in this role
+real,Software & DevOps Engineer,teamwork,2,0,0.0,100.0,,3.0,false,true,skill held by students but not demanded in this role
+real,Software Tester / QA,python,1,0,0.0,100.0,,2.0,false,true,skill held by students but not demanded in this role
+real,Network Engineer,data analysis,1,0,0.0,100.0,,4.0,false,true,skill held by students but not demanded in this role
+real,Software & DevOps Engineer,communication,2,0,0.0,100.0,,3.0,false,true,skill held by students but not demanded in this role
+real,Network Engineer,excel,1,0,0.0,100.0,,4.0,false,true,skill held by students but not demanded in this role
+real,Software Tester / QA,presentation,1,0,0.0,100.0,,2.0,false,true,skill held by students but not demanded in this role
+real,Backend Developer,teamwork,2,0,0.0,100.0,,2.0,false,true,skill held by students but not demanded in this role
+real,Network Engineer,linux,1,0,0.0,100.0,,4.0,false,true,skill held by students but not demanded in this role
+real,Software Tester / QA,teamwork,1,0,0.0,100.0,,2.0,false,true,skill held by students but not demanded in this role
+real,Software Tester / QA,html/css,1,0,0.0,100.0,,2.0,false,true,skill held by students but not demanded in this role
+real,Mobile App Developer,teamwork,2,0,0.0,100.0,,2.5,false,true,skill held by students but not demanded in this role
+real,Cybersecurity Specialist,python,5,0,0.0,100.0,,2.8,false,true,skill held by students but not demanded in this role
+real,"Design, Media & Marketing",teamwork,2,0,0.0,100.0,,5.0,false,true,skill held by students but not demanded in this role
+real,Software Tester / QA,git,1,0,0.0,100.0,,2.0,false,true,skill held by students but not demanded in this role

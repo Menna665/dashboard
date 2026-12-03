@@ -1,0 +1,6 @@
+dataset_name,layer_or_domain,row_count,notes
+gold_market_demand,Gold Layer (Aggregated Rows),2044,"Aggregated rows across 17 roles and 3 markets (Egypt, Arab region (non-Egypt), Global (AI Jobs)); no salary; verify Silver counts from Silver files"
+gold_role_skills,Gold Layer (Aggregated Rows),142,"Cleaned skill rows with recomputed market_demand_pct; covers 14 of 17 roles (missing: IT & Tech Support, Mobile App Developer, Software & DevOps Engineer); no salary"
+gold_talent_by_cohort,Gold Layer (Aggregated Rows),218,"Aggregated cohort rows (real=53, synthetic=1000, total=1053 talent); 59 valid responses before exclusions, 6 excluded (unclear/empty role), Other excluded in cohort view; 1 null in sample_biggest_challenges handled in UI"
+gold_skill_gap_real,Gold Layer (Aggregated Rows),160,Full-outer skill gap rows for real cohort; measured prioritized over total_jobs=0; skill_gap_pct = market_demand_pct - talent_supply_pct where valid (else null); row count change vs prior 270 documented
+gold_skill_gap_synthetic,Gold Layer (Aggregated Rows),82,Full-outer skill gap rows for synthetic cohort; kept separate from real; measured prioritized over total_jobs=0; skill_gap_pct = market_demand_pct - talent_supply_pct where valid (else null); row count change vs prior 198 documented

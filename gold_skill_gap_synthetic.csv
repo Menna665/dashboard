@@ -1,0 +1,83 @@
+cohort_type,target_role,skill,total_candidates,total_jobs,market_demand_pct,talent_supply_pct,skill_gap_pct,avg_readiness,has_job_data,measured,gap_status_label
+synthetic,Data Analyst & Science,python,172,127,76.38,52.91,23.47,3.35,true,true,demand higher than supply
+synthetic,Data Analyst & Science,teamwork,172,127,50.39,27.33,23.06,3.17,true,true,demand higher than supply
+synthetic,Data Engineer,sql,182,51,76.47,58.79,17.68,3.4,true,true,demand higher than supply
+synthetic,Data Engineer,python,182,51,70.59,62.09,8.5,3.28,true,true,demand higher than supply
+synthetic,AI / ML Engineer,python,173,1003,56.13,56.65,-0.52,3.32,true,true,supply equal to or higher than demand
+synthetic,AI / ML Engineer,communication,173,1003,26.92,34.68,-7.76,3.15,true,true,supply equal to or higher than demand
+synthetic,Data Analyst & Science,sql,172,127,48.03,57.56,-9.53,3.23,true,true,supply equal to or higher than demand
+synthetic,Data Analyst & Science,statistics,172,127,51.97,62.21,-10.24,3.21,true,true,supply equal to or higher than demand
+synthetic,Software & DevOps Engineer,html/css,137,0,0.0,10.95,,3.07,false,true,skill held by students but not demanded in this role
+synthetic,Data Engineer,communication,182,51,21.57,34.62,-13.05,3.13,true,true,supply equal to or higher than demand
+synthetic,AI / ML Engineer,teamwork,173,1003,22.13,36.42,-14.29,3.33,true,true,supply equal to or higher than demand
+synthetic,AI / ML Engineer,problem solving,173,1003,21.54,36.42,-14.88,3.19,true,true,supply equal to or higher than demand
+synthetic,Data Analyst & Science,communication,172,127,18.11,33.72,-15.61,2.88,true,true,supply equal to or higher than demand
+synthetic,Data Engineer,problem solving,182,51,15.69,32.97,-17.28,3.02,true,true,supply equal to or higher than demand
+synthetic,Data Analyst & Science,problem solving,172,127,15.75,36.63,-20.88,3.13,true,true,supply equal to or higher than demand
+synthetic,Data Engineer,teamwork,182,51,13.73,34.62,-20.89,3.3,true,true,supply equal to or higher than demand
+synthetic,Cybersecurity Specialist,excel,40,0,0.0,25.0,,2.9,false,true,skill held by students but not demanded in this role
+synthetic,Backend Developer,communication,112,0,0.0,28.57,,3.47,false,true,skill held by students but not demanded in this role
+synthetic,Backend Developer,teamwork,112,0,0.0,29.46,,3.03,false,true,skill held by students but not demanded in this role
+synthetic,Software & DevOps Engineer,teamwork,137,0,0.0,32.12,,3.02,false,true,skill held by students but not demanded in this role
+synthetic,"Design, Media & Marketing",problem solving,28,0,0.0,32.14,,3.44,false,true,skill held by students but not demanded in this role
+synthetic,Cybersecurity Specialist,teamwork,40,0,0.0,32.5,,2.85,false,true,skill held by students but not demanded in this role
+synthetic,Software & DevOps Engineer,excel,137,0,0.0,32.85,,3.02,false,true,skill held by students but not demanded in this role
+synthetic,Data Analyst & Science,power bi,172,127,37.8,70.93,-33.13,3.19,true,true,supply equal to or higher than demand
+synthetic,Frontend Developer,teamwork,103,0,0.0,33.98,,3.06,false,true,skill held by students but not demanded in this role
+synthetic,Cybersecurity Specialist,communication,40,0,0.0,35.0,,2.71,false,true,skill held by students but not demanded in this role
+synthetic,Data Engineer,git,182,51,27.45,63.74,-36.29,3.31,true,true,supply equal to or higher than demand
+synthetic,Backend Developer,excel,112,0,0.0,36.61,,3.32,false,true,skill held by students but not demanded in this role
+synthetic,Data Engineer,cloud,182,51,27.45,64.29,-36.84,3.33,true,true,supply equal to or higher than demand
+synthetic,Software & DevOps Engineer,communication,137,0,0.0,37.23,,2.8,false,true,skill held by students but not demanded in this role
+synthetic,Backend Developer,problem solving,112,0,0.0,37.5,,2.95,false,true,skill held by students but not demanded in this role
+synthetic,AI / ML Engineer,excel,173,0,0.0,37.57,,3.12,false,true,skill held by students but not demanded in this role
+synthetic,Data Engineer,excel,182,0,0.0,37.91,,3.12,false,true,skill held by students but not demanded in this role
+synthetic,Mobile App Developer,communication,36,0,0.0,38.89,,2.93,false,true,skill held by students but not demanded in this role
+synthetic,Frontend Developer,excel,103,0,0.0,39.81,,3.0,false,true,skill held by students but not demanded in this role
+synthetic,AI / ML Engineer,git,173,1003,19.14,58.96,-39.82,3.3,true,true,supply equal to or higher than demand
+synthetic,AI / ML Engineer,statistics,173,1003,20.94,61.85,-40.91,3.27,true,true,supply equal to or higher than demand
+synthetic,Network Engineer,communication,17,0,0.0,41.18,,3.0,false,true,skill held by students but not demanded in this role
+synthetic,Network Engineer,linux,17,0,0.0,41.18,,3.57,false,true,skill held by students but not demanded in this role
+synthetic,Software & DevOps Engineer,python,137,0,0.0,41.61,,3.11,false,true,skill held by students but not demanded in this role
+synthetic,"Design, Media & Marketing",marketing,28,0,0.0,42.86,,3.5,false,false,not_measured (not in the form)
+synthetic,Data Engineer,linux,182,51,23.53,67.58,-44.05,3.29,true,true,supply equal to or higher than demand
+synthetic,Network Engineer,teamwork,17,0,0.0,47.06,,2.75,false,true,skill held by students but not demanded in this role
+synthetic,Network Engineer,python,17,0,0.0,47.06,,2.25,false,true,skill held by students but not demanded in this role
+synthetic,Network Engineer,excel,17,0,0.0,47.06,,3.0,false,true,skill held by students but not demanded in this role
+synthetic,AI / ML Engineer,linux,173,1003,21.64,68.79,-47.15,3.32,true,true,supply equal to or higher than demand
+synthetic,Mobile App Developer,excel,36,0,0.0,47.22,,3.35,false,true,skill held by students but not demanded in this role
+synthetic,Mobile App Developer,teamwork,36,0,0.0,47.22,,2.88,false,true,skill held by students but not demanded in this role
+synthetic,Software & DevOps Engineer,javascript,137,0,0.0,47.45,,3.18,false,true,skill held by students but not demanded in this role
+synthetic,AI / ML Engineer,machine learning,173,1003,12.66,63.01,-50.35,3.18,true,true,supply equal to or higher than demand
+synthetic,Software & DevOps Engineer,java,137,0,0.0,54.01,,3.19,false,true,skill held by students but not demanded in this role
+synthetic,Cybersecurity Specialist,git,40,0,0.0,55.0,,2.5,false,true,skill held by students but not demanded in this role
+synthetic,Backend Developer,sql,112,0,0.0,55.36,,3.32,false,true,skill held by students but not demanded in this role
+synthetic,Cybersecurity Specialist,python,40,0,0.0,57.5,,2.96,false,true,skill held by students but not demanded in this role
+synthetic,Frontend Developer,html/css,103,0,0.0,59.22,,3.1,false,true,skill held by students but not demanded in this role
+synthetic,Frontend Developer,javascript,103,0,0.0,59.22,,3.1,false,true,skill held by students but not demanded in this role
+synthetic,Backend Developer,git,112,0,0.0,59.82,,3.34,false,true,skill held by students but not demanded in this role
+synthetic,Data Engineer,data analysis,182,0,0.0,60.44,,3.47,false,true,skill held by students but not demanded in this role
+synthetic,AI / ML Engineer,data analysis,173,1003,6.08,67.63,-61.55,3.36,true,true,supply equal to or higher than demand
+synthetic,Data Analyst & Science,data analysis,172,0,0.0,61.63,,3.23,false,true,skill held by students but not demanded in this role
+synthetic,Software & DevOps Engineer,git,137,0,0.0,62.04,,3.12,false,true,skill held by students but not demanded in this role
+synthetic,Mobile App Developer,git,36,0,0.0,63.89,,3.0,false,true,skill held by students but not demanded in this role
+synthetic,Mobile App Developer,problem solving,36,0,0.0,63.89,,3.0,false,true,skill held by students but not demanded in this role
+synthetic,Mobile App Developer,java,36,0,0.0,63.89,,3.22,false,true,skill held by students but not demanded in this role
+synthetic,Backend Developer,java,112,0,0.0,64.29,,3.26,false,true,skill held by students but not demanded in this role
+synthetic,"Design, Media & Marketing",presentation,28,0,0.0,64.29,,3.33,false,true,skill held by students but not demanded in this role
+synthetic,"Design, Media & Marketing",teamwork,28,0,0.0,64.29,,3.17,false,true,skill held by students but not demanded in this role
+synthetic,Software & DevOps Engineer,sql,137,0,0.0,65.69,,3.23,false,true,skill held by students but not demanded in this role
+synthetic,Frontend Developer,git,103,0,0.0,66.02,,2.97,false,true,skill held by students but not demanded in this role
+synthetic,Backend Developer,javascript,112,0,0.0,66.07,,3.27,false,true,skill held by students but not demanded in this role
+synthetic,Backend Developer,linux,112,0,0.0,66.96,,3.37,false,true,skill held by students but not demanded in this role
+synthetic,Software & DevOps Engineer,problem solving,137,0,0.0,69.34,,3.06,false,true,skill held by students but not demanded in this role
+synthetic,Cybersecurity Specialist,linux,40,0,0.0,70.0,,2.82,false,true,skill held by students but not demanded in this role
+synthetic,Backend Developer,python,112,0,0.0,70.54,,3.3,false,true,skill held by students but not demanded in this role
+synthetic,Network Engineer,problem solving,17,0,0.0,70.59,,2.92,false,true,skill held by students but not demanded in this role
+synthetic,"Design, Media & Marketing",excel,28,0,0.0,71.43,,3.35,false,true,skill held by students but not demanded in this role
+synthetic,Mobile App Developer,html/css,36,0,0.0,72.22,,3.0,false,true,skill held by students but not demanded in this role
+synthetic,Data Analyst & Science,excel,172,0,0.0,75.0,,3.07,false,true,skill held by students but not demanded in this role
+synthetic,"Design, Media & Marketing",communication,28,0,0.0,75.0,,3.33,false,true,skill held by students but not demanded in this role
+synthetic,Frontend Developer,problem solving,103,0,0.0,76.7,,2.95,false,true,skill held by students but not demanded in this role
+synthetic,Frontend Developer,communication,103,0,0.0,76.7,,2.96,false,true,skill held by students but not demanded in this role
+synthetic,Cybersecurity Specialist,problem solving,40,0,0.0,77.5,,2.68,false,true,skill held by students but not demanded in this role

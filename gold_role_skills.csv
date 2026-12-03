@@ -1,0 +1,143 @@
+target_role,skill,jobs_with_skill,total_role_jobs,market_demand_pct
+AI / ML Engineer,agile,247,1003,24.63
+AI / ML Engineer,ai literacy,55,1003,5.48
+AI / ML Engineer,ai policy,46,1003,4.59
+AI / ML Engineer,api,98,1003,9.77
+AI / ML Engineer,auditing,54,1003,5.38
+AI / ML Engineer,autogen,44,1003,4.39
+AI / ML Engineer,business analysis,52,1003,5.18
+AI / ML Engineer,c++,54,1003,5.38
+AI / ML Engineer,cloud,258,1003,25.72
+AI / ML Engineer,cloud (aws/gcp/azure),51,1003,5.08
+AI / ML Engineer,communication,270,1003,26.92
+AI / ML Engineer,computer vision,51,1003,5.08
+AI / ML Engineer,control systems,54,1003,5.38
+AI / ML Engineer,cuda,40,1003,3.99
+AI / ML Engineer,cybersecurity,43,1003,4.29
+AI / ML Engineer,data analysis,61,1003,6.08
+AI / ML Engineer,deep learning,38,1003,3.79
+AI / ML Engineer,deployment,53,1003,5.28
+AI / ML Engineer,diffusion models,55,1003,5.48
+AI / ML Engineer,distributed systems,99,1003,9.87
+AI / ML Engineer,docker,56,1003,5.58
+AI / ML Engineer,documentation,49,1003,4.89
+AI / ML Engineer,enterprise architecture,31,1003,3.09
+AI / ML Engineer,ethics frameworks,44,1003,4.39
+AI / ML Engineer,eu ai act,53,1003,5.28
+AI / ML Engineer,fine-tuning,164,1003,16.35
+AI / ML Engineer,genai apis,58,1003,5.78
+AI / ML Engineer,git,192,1003,19.14
+AI / ML Engineer,kubernetes,83,1003,8.28
+AI / ML Engineer,langchain,39,1003,3.89
+AI / ML Engineer,legal knowledge,53,1003,5.28
+AI / ML Engineer,linux,217,1003,21.64
+AI / ML Engineer,llm apis,50,1003,4.99
+AI / ML Engineer,llm fine-tuning,42,1003,4.19
+AI / ML Engineer,llm integration,52,1003,5.18
+AI / ML Engineer,llms,49,1003,4.89
+AI / ML Engineer,machine learning,127,1003,12.66
+AI / ML Engineer,mathematics,39,1003,3.89
+AI / ML Engineer,ml security,43,1003,4.29
+AI / ML Engineer,networking,42,1003,4.19
+AI / ML Engineer,planning systems,42,1003,4.19
+AI / ML Engineer,power bi,43,1003,4.29
+AI / ML Engineer,problem solving,216,1003,21.54
+AI / ML Engineer,product strategy,57,1003,5.68
+AI / ML Engineer,prompt engineering,55,1003,5.48
+AI / ML Engineer,publishing,41,1003,4.09
+AI / ML Engineer,python,563,1003,56.13
+AI / ML Engineer,pytorch,226,1003,22.53
+AI / ML Engineer,rag,63,1003,6.28
+AI / ML Engineer,red teaming,42,1003,4.19
+AI / ML Engineer,research,249,1003,24.83
+AI / ML Engineer,risk analysis,44,1003,4.39
+AI / ML Engineer,risk assessment,34,1003,3.39
+AI / ML Engineer,risk management,50,1003,4.99
+AI / ML Engineer,ros,46,1003,4.59
+AI / ML Engineer,simulation,58,1003,5.78
+AI / ML Engineer,sql,252,1003,25.12
+AI / ML Engineer,stakeholder mgmt,61,1003,6.08
+AI / ML Engineer,statistics,210,1003,20.94
+AI / ML Engineer,storage,38,1003,3.79
+AI / ML Engineer,system design,96,1003,9.57
+AI / ML Engineer,teamwork,222,1003,22.13
+AI / ML Engineer,tensorflow,41,1003,4.09
+AI / ML Engineer,tool use,44,1003,4.39
+AI / ML Engineer,vector dbs,54,1003,5.38
+AI / ML Engineer,vision-language models,49,1003,4.89
+Data Analyst & Science,advanced statistics,46,127,36.22
+Data Analyst & Science,agile,26,127,20.47
+Data Analyst & Science,causal inference,50,127,39.37
+Data Analyst & Science,cloud,33,127,25.98
+Data Analyst & Science,communication,23,127,18.11
+Data Analyst & Science,deep learning,53,127,41.73
+Data Analyst & Science,git,24,127,18.9
+Data Analyst & Science,linux,23,127,18.11
+Data Analyst & Science,machine learning,50,127,39.37
+Data Analyst & Science,ml algorithms,43,127,33.86
+Data Analyst & Science,power bi,48,127,37.8
+Data Analyst & Science,problem solving,20,127,15.75
+Data Analyst & Science,python,97,127,76.38
+Data Analyst & Science,research,26,127,20.47
+Data Analyst & Science,scikit-learn,49,127,38.58
+Data Analyst & Science,sql,61,127,48.03
+Data Analyst & Science,statistics,66,127,51.97
+Data Analyst & Science,teamwork,64,127,50.39
+Data Engineer,agile,10,51,19.61
+Data Engineer,airflow,36,51,70.59
+Data Engineer,cloud,14,51,27.45
+Data Engineer,communication,11,51,21.57
+Data Engineer,dbt,36,51,70.59
+Data Engineer,etl,33,51,64.71
+Data Engineer,feature stores,38,51,74.51
+Data Engineer,git,14,51,27.45
+Data Engineer,linux,12,51,23.53
+Data Engineer,problem solving,8,51,15.69
+Data Engineer,python,36,51,70.59
+Data Engineer,research,4,51,7.84
+Data Engineer,spark,31,51,60.78
+Data Engineer,sql,39,51,76.47
+Data Engineer,statistics,14,51,27.45
+Data Engineer,teamwork,7,51,13.73
+"Design, Media & Marketing",3d max,1,920,0.11
+"Design, Media & Marketing",autocad,1,920,0.11
+"Design, Media & Marketing",sketchup,1,920,0.11
+Engineering,agile,57,804,7.09
+Engineering,bert,39,804,4.85
+Engineering,ci/cd,35,804,4.35
+Engineering,cloud,97,804,12.06
+Engineering,cnns,37,804,4.6
+Engineering,communication,61,804,7.59
+Engineering,cuda,77,804,9.58
+Engineering,docker,37,804,4.6
+Engineering,documentation,59,804,7.34
+Engineering,embeddings,36,804,4.48
+Engineering,git,65,804,8.08
+Engineering,gpu computing,42,804,5.22
+Engineering,hugging face,42,804,5.22
+Engineering,image processing,37,804,4.6
+Engineering,kubernetes,40,804,4.98
+Engineering,langchain,38,804,4.73
+Engineering,linux,68,804,8.46
+Engineering,llm apis,53,804,6.59
+Engineering,llms,76,804,9.45
+Engineering,mlflow,36,804,4.48
+Engineering,monitoring,36,804,4.48
+Engineering,neural networks,49,804,6.09
+Engineering,nlp,55,804,6.84
+Engineering,opencv,34,804,4.23
+Engineering,problem solving,70,804,8.71
+Engineering,prompt design,48,804,5.97
+Engineering,python,246,804,30.6
+Engineering,pytorch,76,804,9.45
+Engineering,research,84,804,10.45
+Engineering,search systems,40,804,4.98
+Engineering,sql,70,804,8.71
+Engineering,statistics,51,804,6.34
+Engineering,teamwork,70,804,8.71
+Engineering,tensorflow,45,804,5.6
+Engineering,testing,53,804,6.59
+Engineering,text processing,37,804,4.6
+Engineering,transformers,44,804,5.47
+Engineering,vector dbs,41,804,5.1
+Healthcare,dental assistant,1,260,0.38

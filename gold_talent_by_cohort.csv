@@ -1,0 +1,219 @@
+cohort_type,is_synthetic,target_role,governorate,skill_level,talent_count,avg_readiness,sample_learning_methods,sample_biggest_challenges,cohort_total_talent
+real,false,AI / ML Engineer,Dakahlia,Intermediate,10,2.8,"Online courses, Self-taught","Lack of practical experience, Few opportunities in my governorate, Don't know where to start",53
+real,false,Data Analyst & Science,Dakahlia,Intermediate,6,3.33,"University, Online courses, Internship","Lack of practical experience, Few opportunities in my governorate",53
+real,false,Data Engineer,Dakahlia,Intermediate,4,3.0,University,Low salaries,53
+real,false,Frontend Developer,Dakahlia,Intermediate,2,2.5,"University, Online courses, Training program",Lack of practical experience,53
+real,false,Healthcare,Gharbia,Intermediate,2,5.0,Self-taught,"Lack of practical experience, Few opportunities in my governorate",53
+real,false,Cybersecurity Specialist,Cairo,Beginner,2,1.5,"University, Training program, Self-taught","Lack of skills, Don't know where to start",53
+real,false,Cybersecurity Specialist,Gharbia,Intermediate,1,4.0,"Online courses, Training program, Self-taught, Internship, Work experience","Lack of practical experience, Few opportunities in my governorate",53
+real,false,Cybersecurity Specialist,Dakahlia,Beginner,1,4.0,"University, Online courses, Self-taught","Lack of skills, Few opportunities in my governorate, Don't know where to start",53
+real,false,Software Tester / QA,Alexandria,Intermediate,1,2.0,"University, Online courses, Training program, Self-taught, Internship","Lack of practical experience, Low salaries, Don't know where to start",53
+real,false,Software & DevOps Engineer,Dakahlia,Intermediate,1,4.0,"Online courses, Training program, Work experience","Lack of practical experience, Few opportunities in my governorate, Low salaries",53
+real,false,Software & DevOps Engineer,Gharbia,Intermediate,1,2.0,Self-taught,Lack of practical experience,53
+real,false,Cybersecurity Specialist,Dakahlia,Intermediate,1,3.0,"University, Online courses, Self-taught",Don't know where to start,53
+real,false,Data Engineer,Cairo,Intermediate,1,3.0,"University, Training program, Internship, Work experience","Lack of skills, Lack of practical experience, Don't know where to start",53
+real,false,"Design, Media & Marketing",Gharbia,Advanced,1,5.0,"Online courses, Self-taught, Internship, Work experience",Don't know where to start,53
+real,false,Network Engineer,Dakahlia,Advanced,1,4.0,"University, Online courses, Training program, Self-taught","Lack of practical experience, Few opportunities in my governorate",53
+real,false,AI / ML Engineer,Cairo,Intermediate,1,4.0,"University, Online courses, Training program, Self-taught, Internship, Work experience","Few opportunities in my governorate, Don't know where to start",53
+real,false,Data Analyst & Science,Gharbia,Beginner,1,1.0,"University, Online courses, Self-taught",Lack of practical experience,53
+real,false,Data Engineer,Cairo,Beginner,1,1.0,University,Don't know where to start,53
+real,false,Engineering,Dakahlia,Intermediate,1,2.0,"Online courses, Internship",Don't know where to start,53
+real,false,Mobile App Developer,Dakahlia,Intermediate,1,3.0,"University, Online courses, Training program, Self-taught","Lack of skills, Lack of practical experience, Few opportunities in my governorate, Low salaries",53
+real,false,"Design, Media & Marketing",Dakahlia,Intermediate,1,5.0,"University, Training program, Internship","Few opportunities in my governorate, Low salaries, Don't know where to start",53
+real,false,Backend Developer,Gharbia,Advanced,1,1.0,"University, Online courses, Training program, Self-taught, Internship","Lack of skills, Lack of practical experience",53
+real,false,Mobile App Developer,Dakahlia,Beginner,1,2.0,"University, Self-taught","Lack of skills, Lack of practical experience, Few opportunities in my governorate, Low salaries",53
+real,false,Data Analyst & Science,Alexandria,Intermediate,1,3.0,"Online courses, Self-taught","Lack of practical experience, Don't know where to start",53
+real,false,Data Analyst & Science,Dakahlia,Advanced,1,4.0,"Online courses, Self-taught","Few opportunities in my governorate, Low salaries",53
+real,false,Data Engineer,Gharbia,Intermediate,1,4.0,"University, Online courses, Training program, Internship","Few opportunities in my governorate, Don't know where to start",53
+real,false,AI / ML Engineer,Qena,Beginner,1,2.0,"Online courses, Self-taught","Lack of skills, Lack of practical experience, Few opportunities in my governorate",53
+real,false,Backend Developer,Dakahlia,Intermediate,1,3.0,"Self-taught, Internship",Don't know where to start,53
+real,false,Frontend Developer,Gharbia,Beginner,1,2.0,"Online courses, Self-taught","Lack of practical experience, Few opportunities in my governorate, Don't know where to start",53
+real,false,Frontend Developer,Giza,Intermediate,1,4.0,"Online courses, Training program, Self-taught","Lack of practical experience, Few opportunities in my governorate",53
+real,false,Frontend Developer,Dakahlia,Beginner,1,1.0,University,,53
+real,false,AI / ML Engineer,Dakahlia,Beginner,1,2.0,"Online courses, Self-taught","Lack of skills, Lack of practical experience, Few opportunities in my governorate",53
+real,false,Data Analyst & Science,Cairo,Intermediate,1,3.0,"University, Online courses, Training program, Self-taught","Lack of practical experience, Few opportunities in my governorate, Don't know where to start",53
+synthetic,true,Data Engineer,Dakahlia,Intermediate,58,3.36,"Online courses, Self-taught",Don't know where to start,1000
+synthetic,true,Data Analyst & Science,Dakahlia,Intermediate,55,3.31,"University, Online courses, Training program","Lack of practical experience, Don't know where to start",1000
+synthetic,true,AI / ML Engineer,Dakahlia,Intermediate,55,3.51,Online courses,"Few opportunities in my governorate, Lack of skills",1000
+synthetic,true,Software & DevOps Engineer,Dakahlia,Intermediate,44,3.3,Internship,Don't know where to start,1000
+synthetic,true,Backend Developer,Dakahlia,Intermediate,39,3.26,"Self-taught, Online courses, Training program","Low salaries, Lack of practical experience, Few opportunities in my governorate",1000
+synthetic,true,Frontend Developer,Dakahlia,Intermediate,37,3.19,"Online courses, Self-taught","Lack of practical experience, Don't know where to start",1000
+synthetic,true,AI / ML Engineer,Dakahlia,Beginner,28,2.07,"University, Online courses",Lack of skills,1000
+synthetic,true,Software & DevOps Engineer,Dakahlia,Beginner,25,2.2,"Training program, Online courses, University",Don't know where to start,1000
+synthetic,true,Data Engineer,Dakahlia,Beginner,23,2.3,Online courses,"Don't know where to start, Lack of practical experience",1000
+synthetic,true,Data Engineer,Cairo,Intermediate,21,3.33,"Self-taught, Training program",Low salaries,1000
+synthetic,true,AI / ML Engineer,Cairo,Intermediate,20,3.05,Online courses,"Lack of practical experience, Low salaries",1000
+synthetic,true,Data Analyst & Science,Dakahlia,Beginner,19,2.47,"Self-taught, Training program","Lack of practical experience, Don't know where to start, Few opportunities in my governorate",1000
+synthetic,true,Cybersecurity Specialist,Dakahlia,Intermediate,16,2.88,"Self-taught, University",Few opportunities in my governorate,1000
+synthetic,true,Frontend Developer,Dakahlia,Beginner,13,2.23,"Training program, Self-taught, University","Lack of skills, Few opportunities in my governorate, Low salaries",1000
+synthetic,true,Backend Developer,Gharbia,Intermediate,13,3.69,University,"Lack of skills, Lack of practical experience, Low salaries",1000
+synthetic,true,Data Analyst & Science,Gharbia,Intermediate,13,3.54,Online courses,Low salaries,1000
+synthetic,true,Frontend Developer,Cairo,Intermediate,13,3.23,Training program,Few opportunities in my governorate,1000
+synthetic,true,Data Analyst & Science,Giza,Intermediate,12,3.67,Online courses,"Low salaries, Lack of practical experience",1000
+synthetic,true,AI / ML Engineer,Gharbia,Intermediate,12,3.25,"Internship, Online courses",Lack of skills,1000
+synthetic,true,Backend Developer,Cairo,Intermediate,12,3.42,"Training program, Self-taught, University","Lack of practical experience, Low salaries",1000
+synthetic,true,Mobile App Developer,Dakahlia,Intermediate,12,3.5,"Training program, Internship, Self-taught","Lack of practical experience, Low salaries",1000
+synthetic,true,Backend Developer,Dakahlia,Beginner,12,2.17,"Training program, Self-taught","Don't know where to start, Lack of skills",1000
+synthetic,true,Data Engineer,Giza,Intermediate,11,3.64,"Internship, University, Self-taught","Lack of practical experience, Don't know where to start",1000
+synthetic,true,Software & DevOps Engineer,Cairo,Intermediate,11,3.27,"Self-taught, University","Lack of skills, Don't know where to start",1000
+synthetic,true,Data Analyst & Science,Dakahlia,Advanced,10,3.8,"Internship, Online courses",Lack of practical experience,1000
+synthetic,true,Data Analyst & Science,Cairo,Beginner,10,1.9,"Online courses, University","Few opportunities in my governorate, Lack of skills",1000
+synthetic,true,Data Engineer,Alexandria,Intermediate,10,3.1,"Online courses, University, Self-taught",Lack of practical experience,1000
+synthetic,true,AI / ML Engineer,Alexandria,Intermediate,9,3.33,Training program,"Lack of practical experience, Low salaries, Lack of skills",1000
+synthetic,true,Backend Developer,Alexandria,Intermediate,9,3.89,"Online courses, Training program","Few opportunities in my governorate, Lack of practical experience",1000
+synthetic,true,Data Analyst & Science,Cairo,Intermediate,8,3.13,"Self-taught, Online courses, Training program","Lack of practical experience, Low salaries, Lack of skills",1000
+synthetic,true,"Design, Media & Marketing",Dakahlia,Intermediate,8,3.88,"Self-taught, Online courses, Training program",Lack of practical experience,1000
+synthetic,true,AI / ML Engineer,Dakahlia,Advanced,7,4.71,University,"Low salaries, Lack of practical experience",1000
+synthetic,true,Data Analyst & Science,Alexandria,Intermediate,7,2.86,Self-taught,Low salaries,1000
+synthetic,true,AI / ML Engineer,Giza,Intermediate,6,3.67,"University, Online courses",Few opportunities in my governorate,1000
+synthetic,true,Software & DevOps Engineer,Giza,Intermediate,6,3.33,University,"Few opportunities in my governorate, Lack of skills",1000
+synthetic,true,Network Engineer,Dakahlia,Intermediate,6,2.67,"University, Internship","Lack of practical experience, Few opportunities in my governorate",1000
+synthetic,true,Data Analyst & Science,Giza,Beginner,6,1.83,Online courses,Lack of practical experience,1000
+synthetic,true,Frontend Developer,Sharqia,Intermediate,6,3.0,"Online courses, University",Don't know where to start,1000
+synthetic,true,Software & DevOps Engineer,Gharbia,Intermediate,6,3.17,Internship,"Lack of practical experience, Few opportunities in my governorate",1000
+synthetic,true,Software & DevOps Engineer,Alexandria,Beginner,6,2.67,"University, Internship",Few opportunities in my governorate,1000
+synthetic,true,Frontend Developer,Gharbia,Intermediate,6,3.67,"Training program, Online courses","Lack of practical experience, Few opportunities in my governorate",1000
+synthetic,true,Software & DevOps Engineer,Alexandria,Intermediate,5,2.8,"Online courses, Self-taught",Don't know where to start,1000
+synthetic,true,Cybersecurity Specialist,Dakahlia,Beginner,5,1.4,Self-taught,Lack of skills,1000
+synthetic,true,Frontend Developer,Giza,Intermediate,5,2.8,Online courses,Don't know where to start,1000
+synthetic,true,Frontend Developer,Cairo,Beginner,5,2.6,"Internship, Online courses",Lack of skills,1000
+synthetic,true,Mobile App Developer,Dakahlia,Beginner,5,2.0,Internship,"Lack of practical experience, Lack of skills, Don't know where to start",1000
+synthetic,true,Data Engineer,Damietta,Intermediate,5,3.2,"Internship, Work experience, Online courses",Lack of practical experience,1000
+synthetic,true,Software & DevOps Engineer,Dakahlia,Advanced,5,4.0,"Online courses, Self-taught, University","Few opportunities in my governorate, Lack of skills",1000
+synthetic,true,Mobile App Developer,Cairo,Beginner,5,1.8,"Training program, Work experience, Self-taught","Don't know where to start, Lack of practical experience, Lack of skills",1000
+synthetic,true,Data Engineer,Cairo,Beginner,5,1.8,Online courses,"Lack of practical experience, Lack of skills",1000
+synthetic,true,"Design, Media & Marketing",Dakahlia,Beginner,5,1.8,"University, Online courses, Training program",Don't know where to start,1000
+synthetic,true,Data Engineer,Cairo,Advanced,4,4.75,"University, Work experience, Online courses","Few opportunities in my governorate, Lack of skills",1000
+synthetic,true,Data Analyst & Science,Cairo,Advanced,4,4.75,"University, Training program, Self-taught",Few opportunities in my governorate,1000
+synthetic,true,Data Engineer,Sharqia,Beginner,4,2.75,"University, Self-taught","Lack of skills, Lack of practical experience",1000
+synthetic,true,AI / ML Engineer,Sharqia,Beginner,4,2.75,"Training program, University, Self-taught","Don't know where to start, Few opportunities in my governorate",1000
+synthetic,true,Frontend Developer,Alexandria,Intermediate,4,2.75,"Training program, Self-taught",Lack of practical experience,1000
+synthetic,true,Data Engineer,Gharbia,Beginner,4,2.75,"Online courses, Self-taught",Low salaries,1000
+synthetic,true,Data Engineer,Gharbia,Intermediate,4,3.0,"Online courses, Work experience",Low salaries,1000
+synthetic,true,Cybersecurity Specialist,Cairo,Intermediate,4,3.25,"Internship, Training program, Online courses",Lack of practical experience,1000
+synthetic,true,Software & DevOps Engineer,Cairo,Beginner,4,2.25,"Self-taught, Work experience",Lack of skills,1000
+synthetic,true,Backend Developer,Sharqia,Intermediate,4,3.0,Training program,"Lack of skills, Low salaries",1000
+synthetic,true,AI / ML Engineer,Damietta,Intermediate,4,3.75,"Training program, University","Low salaries, Lack of skills",1000
+synthetic,true,Data Analyst & Science,Damietta,Intermediate,4,3.5,"Internship, Online courses",Few opportunities in my governorate,1000
+synthetic,true,Software & DevOps Engineer,Qalyubia,Beginner,4,1.75,"Training program, Online courses","Lack of practical experience, Don't know where to start, Lack of skills",1000
+synthetic,true,Mobile App Developer,Cairo,Intermediate,4,3.5,"Self-taught, University, Online courses","Few opportunities in my governorate, Don't know where to start",1000
+synthetic,true,Data Engineer,Sohag,Intermediate,4,3.75,"University, Training program",Few opportunities in my governorate,1000
+synthetic,true,Cybersecurity Specialist,Alexandria,Intermediate,3,3.0,University,"Lack of practical experience, Few opportunities in my governorate",1000
+synthetic,true,Software & DevOps Engineer,Gharbia,Advanced,3,4.0,"Internship, Online courses","Low salaries, Lack of skills",1000
+synthetic,true,Data Analyst & Science,Alexandria,Beginner,3,1.67,Training program,"Lack of skills, Lack of practical experience",1000
+synthetic,true,Data Engineer,Sharqia,Intermediate,3,3.67,"Training program, Online courses",Lack of practical experience,1000
+synthetic,true,AI / ML Engineer,Cairo,Advanced,3,3.67,University,"Lack of skills, Low salaries",1000
+synthetic,true,Network Engineer,Dakahlia,Beginner,3,1.67,"University, Internship",Lack of skills,1000
+synthetic,true,Data Engineer,Dakahlia,Advanced,3,4.67,"Internship, Training program","Few opportunities in my governorate, Lack of practical experience",1000
+synthetic,true,Data Engineer,Qalyubia,Beginner,3,2.0,"Training program, Self-taught, Work experience","Lack of practical experience, Few opportunities in my governorate",1000
+synthetic,true,Data Analyst & Science,Gharbia,Beginner,3,1.67,"Online courses, Training program",Low salaries,1000
+synthetic,true,Backend Developer,Cairo,Beginner,3,2.0,Self-taught,"Lack of practical experience, Lack of skills",1000
+synthetic,true,Data Analyst & Science,Sharqia,Beginner,3,2.67,"Self-taught, Internship, University",Don't know where to start,1000
+synthetic,true,"Design, Media & Marketing",Gharbia,Intermediate,3,3.33,University,Lack of skills,1000
+synthetic,true,AI / ML Engineer,Sharqia,Intermediate,3,3.0,"Self-taught, Training program",Lack of practical experience,1000
+synthetic,true,AI / ML Engineer,Gharbia,Advanced,3,4.33,"Training program, Online courses",Few opportunities in my governorate,1000
+synthetic,true,AI / ML Engineer,Gharbia,Beginner,3,2.0,"Self-taught, University",Lack of skills,1000
+synthetic,true,Backend Developer,Qalyubia,Intermediate,3,3.33,"Training program, Self-taught",Lack of practical experience,1000
+synthetic,true,Data Engineer,Alexandria,Beginner,3,4.0,"Online courses, Self-taught",Lack of skills,1000
+synthetic,true,Software & DevOps Engineer,Gharbia,Beginner,3,2.33,"Self-taught, Training program",Lack of practical experience,1000
+synthetic,true,Data Engineer,Qalyubia,Intermediate,3,3.0,Online courses,Low salaries,1000
+synthetic,true,AI / ML Engineer,Alexandria,Beginner,3,2.33,"Online courses, University",Few opportunities in my governorate,1000
+synthetic,true,Data Engineer,Giza,Beginner,2,3.0,"University, Self-taught, Online courses","Lack of skills, Don't know where to start",1000
+synthetic,true,"Design, Media & Marketing",Alexandria,Intermediate,2,4.5,"University, Self-taught, Online courses",Lack of practical experience,1000
+synthetic,true,Data Engineer,Sohag,Beginner,2,2.0,"Training program, Self-taught","Don't know where to start, Low salaries, Lack of skills",1000
+synthetic,true,Software & DevOps Engineer,Port Said,Beginner,2,1.5,University,"Lack of skills, Lack of practical experience, Don't know where to start",1000
+synthetic,true,Backend Developer,Qena,Intermediate,2,4.0,"Online courses, Training program",Lack of practical experience,1000
+synthetic,true,Frontend Developer,Sohag,Intermediate,2,3.0,"University, Training program","Lack of practical experience, Lack of skills",1000
+synthetic,true,Cybersecurity Specialist,Giza,Beginner,2,1.0,"Self-taught, Online courses, Training program","Few opportunities in my governorate, Lack of skills",1000
+synthetic,true,Software & DevOps Engineer,Damietta,Intermediate,2,4.0,"University, Training program","Few opportunities in my governorate, Lack of practical experience",1000
+synthetic,true,Backend Developer,Giza,Intermediate,2,2.5,"Training program, University","Lack of practical experience, Low salaries",1000
+synthetic,true,Frontend Developer,Giza,Beginner,2,1.5,"Self-taught, Training program",Low salaries,1000
+synthetic,true,AI / ML Engineer,Giza,Beginner,2,2.5,"Online courses, University, Training program",Lack of skills,1000
+synthetic,true,Data Engineer,Port Said,Intermediate,2,4.0,Online courses,Lack of skills,1000
+synthetic,true,Cybersecurity Specialist,Giza,Intermediate,2,3.5,"University, Internship, Training program","Don't know where to start, Lack of practical experience",1000
+synthetic,true,AI / ML Engineer,Qalyubia,Advanced,2,4.5,University,"Lack of practical experience, Lack of skills",1000
+synthetic,true,Backend Developer,Sohag,Intermediate,2,3.5,"Online courses, University","Lack of skills, Low salaries, Don't know where to start",1000
+synthetic,true,"Design, Media & Marketing",Cairo,Beginner,2,2.5,Online courses,"Lack of skills, Low salaries",1000
+synthetic,true,"Design, Media & Marketing",Cairo,Intermediate,2,3.0,Training program,"Few opportunities in my governorate, Lack of practical experience",1000
+synthetic,true,Frontend Developer,Alexandria,Beginner,2,1.5,"University, Self-taught","Lack of practical experience, Don't know where to start",1000
+synthetic,true,AI / ML Engineer,Cairo,Beginner,2,3.0,"Self-taught, Online courses","Lack of practical experience, Don't know where to start, Few opportunities in my governorate",1000
+synthetic,true,Data Analyst & Science,Port Said,Intermediate,2,3.0,"Training program, Online courses","Lack of practical experience, Lack of skills",1000
+synthetic,true,Cybersecurity Specialist,Gharbia,Intermediate,2,3.5,"Training program, Self-taught","Few opportunities in my governorate, Low salaries",1000
+synthetic,true,AI / ML Engineer,Sohag,Intermediate,2,3.0,"University, Self-taught, Online courses","Lack of skills, Don't know where to start",1000
+synthetic,true,Data Analyst & Science,Sharqia,Advanced,2,3.0,"University, Online courses","Don't know where to start, Few opportunities in my governorate",1000
+synthetic,true,Network Engineer,Cairo,Beginner,2,3.0,"Internship, Online courses",Don't know where to start,1000
+synthetic,true,Data Analyst & Science,Sohag,Intermediate,2,2.0,"University, Training program, Online courses","Lack of practical experience, Don't know where to start",1000
+synthetic,true,Data Analyst & Science,Giza,Advanced,2,3.5,"University, Online courses, Self-taught",Don't know where to start,1000
+synthetic,true,Backend Developer,Giza,Advanced,2,4.0,"University, Online courses","Lack of practical experience, Don't know where to start",1000
+synthetic,true,Software & DevOps Engineer,Port Said,Intermediate,2,3.5,"Online courses, University, Work experience","Lack of practical experience, Few opportunities in my governorate, Low salaries",1000
+synthetic,true,Data Engineer,Damietta,Advanced,2,3.5,"Online courses, Self-taught",Few opportunities in my governorate,1000
+synthetic,true,Backend Developer,Damietta,Beginner,2,1.0,"Training program, Online courses","Few opportunities in my governorate, Lack of practical experience, Lack of skills",1000
+synthetic,true,Frontend Developer,Gharbia,Beginner,2,2.5,"University, Online courses",Lack of skills,1000
+synthetic,true,Network Engineer,Cairo,Intermediate,1,3.0,Training program,"Lack of practical experience, Few opportunities in my governorate",1000
+synthetic,true,Backend Developer,Dakahlia,Advanced,1,5.0,"Online courses, University","Lack of practical experience, Low salaries",1000
+synthetic,true,AI / ML Engineer,Sohag,Beginner,1,2.0,"Online courses, Self-taught, Training program",Lack of skills,1000
+synthetic,true,Frontend Developer,Giza,Advanced,1,5.0,"Self-taught, University",Low salaries,1000
+synthetic,true,Data Engineer,Port Said,Beginner,1,1.0,"University, Online courses",Lack of practical experience,1000
+synthetic,true,Network Engineer,Sharqia,Intermediate,1,2.0,"Training program, Online courses",Lack of practical experience,1000
+synthetic,true,"Design, Media & Marketing",Qalyubia,Beginner,1,2.0,"Self-taught, Training program",Don't know where to start,1000
+synthetic,true,Mobile App Developer,Gharbia,Advanced,1,4.0,"Online courses, University, Training program","Lack of practical experience, Lack of skills, Few opportunities in my governorate",1000
+synthetic,true,Frontend Developer,Sharqia,Beginner,1,2.0,"Internship, University","Don't know where to start, Lack of skills",1000
+synthetic,true,Mobile App Developer,Alexandria,Beginner,1,3.0,"University, Online courses","Don't know where to start, Lack of practical experience",1000
+synthetic,true,Network Engineer,Dakahlia,Advanced,1,5.0,"Training program, Online courses","Few opportunities in my governorate, Lack of practical experience",1000
+synthetic,true,Frontend Developer,Damietta,Intermediate,1,4.0,University,"Lack of practical experience, Few opportunities in my governorate",1000
+synthetic,true,Software & DevOps Engineer,Alexandria,Advanced,1,4.0,"Training program, University","Low salaries, Don't know where to start",1000
+synthetic,true,Cybersecurity Specialist,Port Said,Beginner,1,1.0,Training program,Lack of skills,1000
+synthetic,true,Data Analyst & Science,Damietta,Beginner,1,3.0,"Online courses, University",Lack of practical experience,1000
+synthetic,true,Mobile App Developer,Qalyubia,Beginner,1,3.0,"University, Online courses, Self-taught","Lack of practical experience, Lack of skills",1000
+synthetic,true,Backend Developer,Giza,Beginner,1,2.0,"Self-taught, University","Don't know where to start, Lack of skills",1000
+synthetic,true,AI / ML Engineer,Qena,Intermediate,1,2.0,Online courses,Don't know where to start,1000
+synthetic,true,Network Engineer,Qalyubia,Intermediate,1,3.0,Self-taught,"Don't know where to start, Few opportunities in my governorate",1000
+synthetic,true,Mobile App Developer,Gharbia,Beginner,1,1.0,"Self-taught, Online courses","Lack of skills, Don't know where to start",1000
+synthetic,true,Mobile App Developer,Giza,Advanced,1,3.0,"University, Training program",Lack of skills,1000
+synthetic,true,Frontend Developer,Gharbia,Advanced,1,5.0,"Training program, Online courses","Lack of practical experience, Low salaries",1000
+synthetic,true,Software & DevOps Engineer,Cairo,Advanced,1,4.0,"Online courses, Training program, Self-taught","Lack of skills, Few opportunities in my governorate",1000
+synthetic,true,Backend Developer,Port Said,Intermediate,1,4.0,"Online courses, University","Lack of practical experience, Low salaries",1000
+synthetic,true,Data Analyst & Science,Port Said,Advanced,1,3.0,Online courses,"Lack of practical experience, Lack of skills",1000
+synthetic,true,Cybersecurity Specialist,Port Said,Intermediate,1,4.0,"Online courses, Internship",Lack of skills,1000
+synthetic,true,Mobile App Developer,Alexandria,Intermediate,1,4.0,"Training program, Online courses, University",Low salaries,1000
+synthetic,true,Cybersecurity Specialist,Gharbia,Beginner,1,2.0,University,Lack of practical experience,1000
+synthetic,true,Data Analyst & Science,Qalyubia,Intermediate,1,3.0,"Online courses, Internship",Lack of practical experience,1000
+synthetic,true,Backend Developer,Damietta,Intermediate,1,2.0,"Self-taught, University, Training program",Lack of practical experience,1000
+synthetic,true,Software & DevOps Engineer,Giza,Beginner,1,1.0,"Training program, Online courses",Don't know where to start,1000
+synthetic,true,Backend Developer,Gharbia,Beginner,1,3.0,"Online courses, University","Lack of skills, Low salaries",1000
+synthetic,true,Software & DevOps Engineer,Sharqia,Intermediate,1,5.0,"Internship, University, Training program","Lack of practical experience, Few opportunities in my governorate",1000
+synthetic,true,"Design, Media & Marketing",Alexandria,Advanced,1,5.0,"Online courses, Training program",Lack of practical experience,1000
+synthetic,true,"Design, Media & Marketing",Giza,Intermediate,1,3.0,"University, Online courses","Lack of practical experience, Low salaries",1000
+synthetic,true,AI / ML Engineer,Qalyubia,Intermediate,1,3.0,"Online courses, Self-taught",Low salaries,1000
+synthetic,true,Data Engineer,Qena,Intermediate,1,4.0,Internship,Don't know where to start,1000
+synthetic,true,Software & DevOps Engineer,Sharqia,Advanced,1,5.0,"University, Training program, Online courses","Lack of practical experience, Few opportunities in my governorate",1000
+synthetic,true,Data Engineer,Sharqia,Advanced,1,4.0,Training program,Lack of skills,1000
+synthetic,true,AI / ML Engineer,Port Said,Intermediate,1,3.0,"Internship, Online courses","Few opportunities in my governorate, Don't know where to start, Low salaries",1000
+synthetic,true,Mobile App Developer,Sharqia,Beginner,1,3.0,"Online courses, Training program, Self-taught","Don't know where to start, Lack of practical experience",1000
+synthetic,true,Cybersecurity Specialist,Dakahlia,Advanced,1,5.0,"Online courses, Internship, Self-taught","Few opportunities in my governorate, Low salaries",1000
+synthetic,true,Network Engineer,Qena,Beginner,1,2.0,Online courses,"Lack of skills, Don't know where to start, Low salaries",1000
+synthetic,true,Cybersecurity Specialist,Alexandria,Beginner,1,3.0,Online courses,"Lack of skills, Few opportunities in my governorate",1000
+synthetic,true,Mobile App Developer,Giza,Intermediate,1,3.0,"Online courses, Training program, University",Low salaries,1000
+synthetic,true,Cybersecurity Specialist,Damietta,Intermediate,1,3.0,"University, Online courses","Lack of skills, Few opportunities in my governorate",1000
+synthetic,true,Data Analyst & Science,Qena,Intermediate,1,3.0,"Work experience, Online courses, Training program","Lack of skills, Lack of practical experience",1000
+synthetic,true,Mobile App Developer,Port Said,Advanced,1,4.0,"Work experience, Internship, Online courses","Lack of practical experience, Few opportunities in my governorate",1000
+synthetic,true,Software & DevOps Engineer,Damietta,Advanced,1,4.0,"Online courses, University",Few opportunities in my governorate,1000
+synthetic,true,Data Analyst & Science,Sharqia,Intermediate,1,4.0,Online courses,"Lack of practical experience, Lack of skills",1000
+synthetic,true,Data Analyst & Science,Sohag,Beginner,1,1.0,"University, Work experience, Internship","Don't know where to start, Lack of skills, Lack of practical experience",1000
+synthetic,true,Frontend Developer,Qena,Intermediate,1,1.0,"University, Self-taught","Lack of practical experience, Don't know where to start",1000
+synthetic,true,Software & DevOps Engineer,Qena,Intermediate,1,3.0,University,Few opportunities in my governorate,1000
+synthetic,true,Data Analyst & Science,Sohag,Advanced,1,4.0,"Online courses, Self-taught, Internship",Don't know where to start,1000
+synthetic,true,Software & DevOps Engineer,Sohag,Intermediate,1,4.0,"University, Online courses, Internship",Lack of practical experience,1000
+synthetic,true,"Design, Media & Marketing",Damietta,Beginner,1,2.0,"Self-taught, Internship","Lack of skills, Few opportunities in my governorate, Lack of practical experience",1000
+synthetic,true,Data Engineer,Damietta,Beginner,1,2.0,Online courses,Lack of practical experience,1000
+synthetic,true,Software & DevOps Engineer,Qalyubia,Intermediate,1,4.0,"Self-taught, Training program, University","Few opportunities in my governorate, Lack of practical experience",1000
+synthetic,true,Data Engineer,Giza,Advanced,1,5.0,"Self-taught, Online courses","Low salaries, Few opportunities in my governorate, Lack of practical experience",1000
+synthetic,true,"Design, Media & Marketing",Gharbia,Beginner,1,3.0,"Self-taught, University, Online courses","Lack of practical experience, Don't know where to start",1000
+synthetic,true,Backend Developer,Qalyubia,Beginner,1,2.0,"University, Training program",Lack of skills,1000
+synthetic,true,Network Engineer,Giza,Intermediate,1,5.0,"Online courses, Training program, Internship",Lack of skills,1000
+synthetic,true,"Design, Media & Marketing",Sharqia,Beginner,1,2.0,"Online courses, Self-taught","Don't know where to start, Lack of skills",1000
+synthetic,true,Backend Developer,Sharqia,Beginner,1,3.0,University,"Lack of skills, Don't know where to start",1000
+synthetic,true,Mobile App Developer,Gharbia,Intermediate,1,3.0,"Online courses, Internship, University",Lack of skills,1000
+synthetic,true,AI / ML Engineer,Damietta,Advanced,1,5.0,"Training program, Online courses",Lack of skills,1000
+synthetic,true,Frontend Developer,Dakahlia,Advanced,1,4.0,"University, Online courses","Low salaries, Lack of practical experience",1000
+synthetic,true,Data Engineer,Gharbia,Advanced,1,5.0,University,Lack of practical experience,1000
